@@ -48,6 +48,8 @@ A sequence of experiments into knowledge, autonomy and the environments in which
 **Explored:** Knowledge capsules, research orchestration, executive direction and experimentation. Components were implemented; end-to-end operation is not verified.  
 **Evolution:** The focus on shared evidence, experimentation and selective context continued into the later applied research systems.
 
+[Historical architecture and reviewed source excerpts](evidence/lotus3-autonomous/README.md)
+
 ### Drive · April
 **Objective:** Represent financial intent across assets and timeframes.  
 **Explored:** Comparison of financial surfaces and matching of equivalent intent.  
