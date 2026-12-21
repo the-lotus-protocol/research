@@ -60,6 +60,8 @@ A sequence of experiments into knowledge, autonomy and the environments in which
 **Explored:** A two-dimensional market prototype with state and settlement interfaces.  
 **Evolution:** A parallel exploration of environments that organise information and choices spatially.
 
+[Historical Drive and Monolith research](evidence/spatial-financial-experiments/README.md)
+
 ### Lotus Intelligence · May–August
 **Objective:** Deliver personalised intelligence without requiring users to manage AI systems or models to absorb all raw research.  
 **Explored:** Evidence-linked commercial research, deterministic validation and operation-specific working views.  
