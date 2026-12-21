@@ -74,6 +74,8 @@ A sequence of experiments into knowledge, autonomy and the environments in which
 **Explored:** Specialised research roles, persistent market knowledge, evidence intake and execution boundaries.  
 **Evolution:** The architecture developed into Stock Atlas.
 
+[Historical Trader, Seer and Meta Trader research](evidence/adaptive-research-systems/README.md)
+
 ## Current research
 
 [Stock Atlas and Sandbox](CURRENT.md)
