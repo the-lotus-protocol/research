@@ -6,7 +6,7 @@ Our independent research began in 2024, before incorporation in July 2025. We bu
 
 ## Current research
 
-**Stock Atlas** — An autonomous research organisation designed to investigate developments, challenge its understanding and accumulate knowledge that informs subsequent research and economic decisions. [Selected public evidence](https://github.com/Recursive-Llama/atlas-showcase). The operational system remains private.
+**Atlas** — An architecture for autonomous organisations of intelligence that become increasingly capable as their knowledge, understanding and experience grow. **StockAtlas** applies this architecture to financial markets, building an interconnected map of the economy to investigate how change propagates and inform decisions. [Current research](CURRENT.md) · [Selected public evidence](https://github.com/Recursive-Llama/atlas-showcase). The operational system remains private.
 
 **Sandbox** — Persistent, visual environments designed to enable intelligences to independently explore, shape and share their working world, building on one another's knowledge and work across sessions. SYS provides supporting connectivity to machines and operational capabilities.
 
