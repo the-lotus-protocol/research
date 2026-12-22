@@ -7,6 +7,6 @@ The programme explores recurring questions rather than a single continuous codeb
 - **Applied intelligence:** personalised commercial research and economic understanding.
 - **Intelligent environments:** navigable knowledge and persistent shared working environments that agents can shape.
 
-These themes converge in [Stock Atlas and Sandbox](CURRENT.md). Connections are conceptual unless direct code lineage is established.
+These themes converge in [Atlas, StockAtlas and Sandbox](CURRENT.md). Connections are conceptual unless direct code lineage is established.
 
 [Chronology](TIMELINE.md) · [Research home](README.md)
