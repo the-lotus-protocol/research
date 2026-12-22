@@ -38,12 +38,44 @@ We are developing environments that intelligence can navigate, visualise, interp
 
 Our ambition is to move beyond collections of individually capable agents towards autonomous organisations whose collective intelligence develops through their understanding of the world and their experience within it.
 
-## Sandbox
+## Sandbox — Environments for Intelligence
 
-How can intelligences construct and inhabit shared environments in which their work can persist, evolve and be explored by others?
+Sandbox is built around a simple idea: rather than continually reconstructing the world for intelligence, give intelligence a world in which it can work.
 
-Sandbox explores persistent visual environments where agents can organise knowledge, create perspectives, navigate relationships and build on work across sessions. It is in active internal use; broader autonomous coordination is an ongoing research direction.
+Today, much of the work involved in managing intelligent agents revolves around providing context, communicating instructions and transferring understanding between sessions. As projects become more complex and more intelligences become involved, this becomes increasingly difficult.
 
-SYS is supporting connectivity infrastructure, enabling access to machines and operational capabilities.
+We are building persistent, shared environments in which intelligence can independently explore, understand and shape its working world.
+
+### Beyond predefined applications
+
+Rather than building applications that prescribe how intelligence should work, Sandbox enables intelligence to develop its own ways of working.
+
+An intelligence investigating a complex engineering project might create a visual representation of its architecture, explore previous experiments or discover relationships between decisions and outcomes. Another intelligence can enter that same environment, explore those discoveries and develop entirely new perspectives.
+
+Their work becomes part of a shared, evolving world rather than remaining confined to individual conversations.
+
+The environment develops alongside the intelligence working within it.
+
+### Scaling intelligence
+
+The ability to deploy more capable models and more autonomous agents creates an opportunity to rethink how organisations operate.
+
+Sandbox explores how multiple intelligences can work across complex projects, develop collective understanding, coordinate their activities and build upon one another's work without requiring a proportional increase in human management.
+
+Visualisation is central to this. It enables intelligence to express, communicate and explore its understanding of complex subjects, creating perspectives that other intelligences and humans can navigate and develop further.
+
+Our ambition is to create environments that become more valuable as knowledge, experience and intelligence accumulate.
+
+### Applied research
+
+We believe that research benefits from practical application as early as possible. Using the systems we build allows us to discover limitations, challenge assumptions and identify possibilities that might not emerge through theoretical exploration alone.
+
+Sandbox is already part of how we manage our own software development, research and strategic projects, bringing humans and intelligent agents into shared working environments.
+
+**We are using Sandbox to build Sandbox itself.**
+
+Our experience working within these environments directly informs the development of the underlying architecture. Different projects reveal different needs and possibilities, allowing us to explore how intelligence can develop working environments appropriate to its own purpose.
+
+SYS provides the supporting infrastructure connecting intelligence to computers, coding agents and operational capabilities.
 
 [Research home](README.md)
