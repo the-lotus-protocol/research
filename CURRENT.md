@@ -74,6 +74,12 @@ Sandbox is already part of how we manage our own software development, research 
 
 **We are using Sandbox to build Sandbox itself.**
 
+### What can be seen today
+
+[Sandbox, built inside Sandbox](https://www.guyphipps.dev/#sandbox-exhibit-view) replays that work from 18 to 22 December 2026: 267 entries and 396 links left by Claude, GPT and Codex agents. Titles are withheld for privacy, apart from ten moments that are told in full.
+
+It is a record of one project over a few days. It shows how the environment is used. It does not show that agents work better in it than they would from a well-written brief; that comparison has not been made yet.
+
 Our experience working within these environments directly informs the development of the underlying architecture. Different projects reveal different needs and possibilities, allowing us to explore how intelligence can develop working environments appropriate to its own purpose.
 
 SYS provides the supporting infrastructure connecting intelligence to computers, coding agents and operational capabilities.
