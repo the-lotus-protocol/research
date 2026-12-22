@@ -72,13 +72,13 @@ A sequence of experiments into knowledge, autonomy and the environments in which
 ### Meta Trader / Trend Atlas · October–December
 **Objective:** Separate research understanding from economic decisions and learn from recorded outcomes.  
 **Explored:** Specialised research roles, persistent market knowledge, evidence intake and execution boundaries.  
-**Evolution:** The architecture developed into Stock Atlas.
+**Evolution:** The architecture developed into StockAtlas, the financial-market application of Atlas.
 
 [Historical Trader, Seer and Meta Trader research](evidence/adaptive-research-systems/README.md)
 
 ## Current research
 
-[Stock Atlas and Sandbox](CURRENT.md)
+[Atlas, StockAtlas and Sandbox](CURRENT.md)
 
 Public references are pinned to surviving source revisions or selected public extracts. Unlinked experiments are documented here without releasing their source. The 2024 dates are retrospective attributions to surviving excerpts, not dates of the later public export.
 
